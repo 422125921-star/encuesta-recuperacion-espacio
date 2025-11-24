@@ -53,6 +53,8 @@
             border-radius: 4px;
             cursor: pointer;
             font-size: 16px;
+            width: 100%;
+            margin-top: 20px;
         }
         button:hover {
             background-color: #0056b3;
@@ -73,7 +75,7 @@
             <h2>Fase 1: Diagnóstico de Necesidades y Seguridad 🏘️</h2>
             
             <h3>1. Percepción de Seguridad y Espacios</h3>
-            <p><strong>INSTRUCCIÓN:</strong> Por favor, adjunte una imagen de un mapa de la colonia donde haya marcado con **ROJO** las zonas más **INSEGURAS** y con **VERDE** las zonas más **SEGURAS**.</p>
+            <p><strong>INSTRUCCIÓN:</strong> Adjunte un mapa de la colonia donde haya marcado con **ROJO** las zonas más **INSEGURAS** y con **VERDE** las zonas más **SEGURAS**.</p>
             
             <label for="mapa_subido">Adjuntar Mapa Marcado:</label>
             <input type="file" id="mapa_subido" name="mapa_subido" accept="image/*" required>
@@ -101,4 +103,46 @@
 
         <div class="section">
             <h3>3. Priorización de Espacios a Recuperar</h3>
-            <p>Seleccione los **TRES (3) espacios** que usted considera más urgentes de
+            <p>Seleccione los **TRES (3) espacios** que usted considera más urgentes de recuperar/mejorar (basado en la descripción de los 7 puntos):</p>
+
+            <div><input type="checkbox" name="espacios_prioritarios" value="1_baldío"><label>1. Terreno Baldío (Cultural/Área verde).</label></div>
+            <div><input type="checkbox" name="espacios_prioritarios" value="2_hacienda"><label>2. Hacienda (Chenku) – Acceso público-privado.</label></div>
+            <div><input type="checkbox" name="espacios_prioritarios" value="3_banqueta"><label>3. Banqueta/Estacionamiento – Consolidar para plaza.</label></div>
+            <div><input type="checkbox" name="espacios_prioritarios" value="4_estacionamiento"><label>4. Área de Estacionamiento – Convertir en plaza pública/juegos.</label></div>
+            <div><input type="checkbox" name="espacios_prioritarios" value="5_henequenera"><label>5. Antigua Henequenera Abandonada – Reconstrucción para usos mixtos.</label></div>
+            <div><input type="checkbox" name="espacios_prioritarios" value="6_arcos"><label>6. Antiguos Arcos – Gestionar su conservación con el INAH.</label></div>
+            <div><input type="checkbox" name="espacios_prioritarios" value="7_area_verde"><label>7. Área Verde Actual – Añadir módulos (descanso, deporte).</label></div>
+        </div>
+        
+        <div class="section">
+            <h2>Fase 2: Retroalimentación de la Propuesta 💡</h2>
+            <p>Aquí presentamos nuestra propuesta general para la recuperación y conexión de los 7 espacios.</p>
+
+            <h3>4. Calificación de la Propuesta</h3>
+            <p>¿Cómo calificarías, en general, la propuesta de recuperar y conectar estos 7 espacios?</p>
+            
+            <div><input type="radio" name="calificacion_propuesta" value="excelente" required><label>Excelente</label></div>
+            <div><input type="radio" name="calificacion_propuesta" value="buena"><label>Buena</label></div>
+            <div><input type="radio" name="calificacion_propuesta" value="regular"><label>Regular</label></div>
+            <div><input type="radio" name="calificacion_propuesta" value="mala"><label>Mala</label></div>
+            <div><input type="radio" name="calificacion_propuesta" value="pésima"><label>Pésima</label></div>
+
+            <br>
+            
+            <h3>5. Mejoras a la Propuesta</h3>
+            <label for="mejoras_propuesta">¿Qué le mejorarías o añadirías específicamente a la propuesta de proyecto?</label>
+            <textarea id="mejoras_propuesta" name="mejoras_propuesta" rows="4" placeholder="Ej: Se deberían incluir más canchas, la zona cultural necesita más talleres, etc."></textarea>
+            
+            <br>
+
+            <h3>6. Comentarios Adicionales</h3>
+            <label for="comentarios_finales">¿Tienes algún otro comentario o sugerencia adicional sobre el proyecto?</label>
+            <textarea id="comentarios_finales" name="comentarios_finales" rows="4"></textarea>
+        </div>
+
+        <button type="submit">Enviar Respuestas de la Encuesta Completa</button>
+    </form>
+
+</div>
+</body>
+</html>
