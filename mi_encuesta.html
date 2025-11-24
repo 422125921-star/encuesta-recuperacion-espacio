@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Recuperación de Espacios Públicos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #fafafa;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], textarea {
+            width: 95%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="checkbox"], input[type="radio"] {
+            margin-right: 10px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Encuesta de Participación Ciudadana: Recuperación de Espacios</h1>
+    <p>Su opinión es clave para el diseño de nuestro proyecto. Sus respuestas son confidenciales y se usarán para priorizar las acciones en la colonia.</p>
+
+    <form name="encuesta-proyecto" method="POST" action="/gracias" data-netlify="true" enctype="multipart/form-data">
+
+        <input type="hidden" name="form-name" value="encuesta-proyecto" />
+        
+        <div class="section">
+            <h2>Fase 1: Diagnóstico de Necesidades y Seguridad 🏘️</h2>
+            
+            <h3>1. Percepción de Seguridad y Espacios</h3>
+            <p><strong>INSTRUCCIÓN:</strong> Por favor, adjunte una imagen de un mapa de la colonia donde haya marcado con **ROJO** las zonas más **INSEGURAS** y con **VERDE** las zonas más **SEGURAS**.</p>
+            
+            <label for="mapa_subido">Adjuntar Mapa Marcado:</label>
+            <input type="file" id="mapa_subido" name="mapa_subido" accept="image/*" required>
+            <small>*(Solo archivos de imagen: .jpg, .png)*</small>
+
+            <br><br>
+
+            <label for="factor_inseguridad">Factor principal que contribuye a la inseguridad en las zonas marcadas:</label>
+            <input type="text" id="factor_inseguridad" name="factor_inseguridad" placeholder="Ej: Falta de alumbrado, abandono, delincuencia..." required>
+        </div>
+
+        <div class="section">
+            <h3>2. Prioridades de la Colonia</h3>
+            <p>Por favor, seleccione las **TRES (3) cosas más importantes** que se necesitan mejorar o atender con urgencia:</p>
+            
+            <div><input type="checkbox" name="prioridades" value="alumbrado"><label>Alumbrado Público.</label></div>
+            <div><input type="checkbox" name="prioridades" value="falta_espacio_publico"><label>Falta de Espacio Público (creación/recuperación).</label></div>
+            <div><input type="checkbox" name="prioridades" value="mejoramiento_vialidad"><label>Mejoramiento de Vialidad (bacheo, banquetas).</label></div>
+            <div><input type="checkbox" name="prioridades" value="equipamiento"><label>Equipamiento Urbano (bancas, botes, bebederos).</label></div>
+            <div><input type="checkbox" name="prioridades" value="seguridad_vigilancia"><label>Seguridad y Vigilancia.</label></div>
+            <div><input type="checkbox" name="prioridades" value="programas_culturales"><label>Programas Culturales y Recreativos.</label></div>
+            <div><input type="checkbox" name="prioridades" value="manejo_residuos"><label>Manejo de Residuos/Limpieza.</label></div>
+            <div><input type="checkbox" name="prioridades" value="comercio_local"><label>Comercio y Empleo Local.</label></div>
+        </div>
+
+        <div class="section">
+            <h3>3. Priorización de Espacios a Recuperar</h3>
+            <p>Seleccione los **TRES (3) espacios** que usted considera más urgentes de
